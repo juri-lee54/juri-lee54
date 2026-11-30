@@ -62,11 +62,4 @@
 </p>
 <br>
 
-## Contact
-<div align="center">
-  <a href="mailto:jurilee54@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://jrlee.tistory.com/"><img src="https://img.shields.io/badge/Tistory-EB5600?style=for-the-badge&logo=tistory&logoColor=white"></a>
-</div>
-
-
 
